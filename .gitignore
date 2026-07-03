@@ -1,0 +1,5 @@
+node_modules/
+dist/
+verify-output/
+.wrangler/
+.gate-banned.txt

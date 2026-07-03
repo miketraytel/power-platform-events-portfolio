@@ -1,0 +1,30 @@
+{
+  "name": "power-platform-events-portfolio",
+  "version": "1.0.0",
+  "description": "Interactive single-file simulation of a production-style Dataverse model-driven app (fictional Contoso tenant) - Power Platform portfolio work sample",
+  "author": "Mikhail Traitel <traytel.mike@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "homepage": "https://power-platform-events-portfolio.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miketraytel/power-platform-events-portfolio.git"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node build.mjs && node verify.mjs",
+    "test": "node build.mjs && node verify.mjs"
+  },
+  "keywords": [
+    "power-platform",
+    "dataverse",
+    "model-driven-app",
+    "dynamics-365",
+    "portfolio"
+  ],
+  "devDependencies": {
+    "docxtemplater": "^3.48.0",
+    "pizzip": "^3.1.7",
+    "playwright": "^1.45.0"
+  }
+}

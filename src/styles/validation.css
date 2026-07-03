@@ -1,0 +1,173 @@
+/* ============================================================
+   Validation dialog styles (rebuilt) values.
+   Scoped under .evtval (the dialog body container).
+   ============================================================ */
+.evtval {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--fluent-font);
+  font-size: 14px;
+  color: var(--fluent-neutral-primary);
+  background: var(--fluent-white);
+}
+
+.evtval .v-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--fluent-neutral-light);
+  background: var(--fluent-white);
+  flex-shrink: 0;
+}
+.evtval .v-title { font-size: 18px; font-weight: 600; margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+.evtval .v-subtitle { font-size: 12px; color: var(--fluent-neutral-secondary); }
+.evtval .v-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.evtval .v-badge-check { background: var(--fluent-neutral-lighter); color: var(--fluent-neutral-secondary); }
+.evtval .v-badge-submit { background: #e6f2ff; color: var(--fluent-primary); }
+
+.evtval .v-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+  background: var(--fluent-neutral-lighter);
+}
+
+.evtval .v-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--fluent-white);
+  box-shadow: var(--fluent-shadow-card);
+  border-radius: var(--fluent-radius);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.evtval .v-summary-ok { border-left: 4px solid var(--fluent-success); color: var(--fluent-success); }
+.evtval .v-summary-bad { border-left: 4px solid var(--fluent-error); color: var(--fluent-error); }
+.evtval .vsu-icon { display: inline-flex; }
+
+.evtval .vs-card {
+  background: var(--fluent-white);
+  border-radius: var(--fluent-radius);
+  margin-bottom: 12px;
+  box-shadow: var(--fluent-shadow-card);
+  overflow: hidden;
+}
+.evtval .vs-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--fluent-neutral-light);
+}
+.evtval .vs-icon { display: inline-flex; }
+.evtval .vs-ok { color: var(--fluent-success); }
+.evtval .vs-bad { color: var(--fluent-error); }
+.evtval .vs-title { font-size: 14px; font-weight: 600; flex: 1; }
+.evtval .vs-counter { font-size: 13px; color: var(--fluent-neutral-secondary); }
+
+.evtval .vi-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--fluent-neutral-lighter);
+}
+.evtval .vi-item:last-child { border-bottom: none; }
+.evtval .vi-skip { opacity: .6; }
+.evtval .vi-icon { display: inline-flex; margin-top: 2px; flex-shrink: 0; }
+.evtval .vi-pass { color: var(--fluent-success); }
+.evtval .vi-fail { color: var(--fluent-error); }
+.evtval .vi-skip .vi-icon, .evtval .vi-icon.vi-skip { color: var(--fluent-neutral-tertiary); }
+.evtval .vi-text { flex: 1; display: flex; flex-direction: column; }
+.evtval .vi-label { font-size: 14px; }
+.evtval .vi-detail { font-size: 12px; color: var(--fluent-neutral-secondary); }
+.evtval .vi-fix {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: none;
+  background: transparent;
+  color: var(--fluent-primary);
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--fluent-font);
+  padding: 4px 8px;
+  border-radius: var(--fluent-radius);
+  cursor: pointer;
+  align-self: center;
+}
+.evtval .vi-fix:hover { background: #e6f2ff; }
+.evtval .vi-fix:active { background: #cce4ff; }
+
+.evtval .v-footer {
+  padding: 16px 20px;
+  border-top: 1px solid var(--fluent-neutral-light);
+  background: var(--fluent-white);
+  flex-shrink: 0;
+}
+.evtval .v-lock-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--fluent-warning-bg);
+  border: 1px solid var(--fluent-warning);
+  color: var(--fluent-warning-text);
+  border-radius: var(--fluent-radius);
+  padding: 8px 12px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+.evtval .v-btnrow { display: flex; justify-content: flex-end; gap: 8px; }
+.evtval .v-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 20px;
+  border-radius: var(--fluent-radius);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--fluent-font);
+  border: 1px solid var(--fluent-neutral-light);
+  background: var(--fluent-white);
+  color: var(--fluent-neutral-primary);
+  cursor: pointer;
+}
+.evtval .v-btn:hover { background: var(--fluent-neutral-lighter); }
+.evtval .v-btn-primary { background: var(--fluent-primary); border-color: var(--fluent-primary); color: #fff; }
+.evtval .v-btn-primary:hover { background: var(--fluent-primary-dark); }
+.evtval .v-btn-primary:disabled {
+  background: var(--fluent-neutral-lighter);
+  border-color: var(--fluent-neutral-lighter);
+  color: var(--fluent-neutral-tertiary);
+  cursor: not-allowed;
+}
+
+.evtval .v-loading, .evtval .v-error {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--fluent-neutral-secondary);
+}
+.evtval .v-error { color: var(--fluent-error-d365); }
+.evtval .v-spinner, .demo-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--fluent-neutral-light);
+  border-top-color: var(--fluent-primary);
+  border-radius: 50%;
+  animation: demo-spin 1s linear infinite;
+}
+@keyframes demo-spin { to { transform: rotate(360deg); } }

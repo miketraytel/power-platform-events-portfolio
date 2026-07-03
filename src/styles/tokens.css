@@ -1,0 +1,56 @@
+/* ============================================================
+   Shared design tokens - Fluent-style visual language used by
+   all panels and the app shell. Values match the production
+   suite's hand-built Fluent palette.
+   ============================================================ */
+:root {
+  --fluent-primary: #0078d4;
+  --fluent-primary-dark: #106ebe;
+  --fluent-primary-darker: #005a9e;
+  --fluent-primary-tint: #e6f2ff;
+  --fluent-primary-tint-active: #cce4ff;
+  --fluent-success: #28a745;
+  --fluent-success-d365: #107c10;
+  --fluent-success-bg: #dff6dd;
+  --fluent-error: #dc3545;
+  --fluent-error-d365: #d13438;
+  --fluent-error-bg: #fde7e9;
+  --fluent-warning: #ffb900;
+  --fluent-warning-bg: #fff4ce;
+  --fluent-warning-text: #986f0b;
+  --fluent-info-bg: #deecf9;
+  --fluent-info-text: #004578;
+  --fluent-neutral-primary: #323130;
+  --fluent-neutral-secondary: #605e5c;
+  --fluent-neutral-tertiary: #a19f9d;
+  --fluent-neutral-disabled: #c8c6c4;
+  --fluent-neutral-light: #edebe9;
+  --fluent-neutral-lighter: #f3f2f1;
+  --fluent-neutral-lightest: #faf9f8;
+  --fluent-white: #ffffff;
+  --fluent-canvas: #fafafa;
+  --fluent-shadow: 0 3.2px 7.2px 0 rgba(0,0,0,.132), 0 0.6px 1.8px 0 rgba(0,0,0,.108);
+  --fluent-shadow-card: 0 1px 2px rgba(0,0,0,.08);
+  --fluent-shadow-hover: 0 4px 12px rgba(0,0,0,.12);
+  --fluent-font: "Segoe UI", "Segoe UI Web (West European)", "Segoe UI Web", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --fluent-radius: 4px;
+
+  /* Dataverse access-level colors (security roles screen) */
+  --level-none: #797775;
+  --level-user: #038387;
+  --level-bu: #0078d4;
+  --level-deep: #c50f1f;
+  --level-org: #107c10;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--fluent-font);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--fluent-neutral-primary);
+  background: var(--fluent-canvas);
+}
