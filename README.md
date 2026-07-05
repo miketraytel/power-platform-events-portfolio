@@ -37,7 +37,7 @@ Nothing here is copied. My production work belongs to my employers and their cli
 
 **Mikhail Traitel** - Senior Power Platform Developer / Solution Architect, 15 years in business process automation. Remote (UTC+4).
 
-[LinkedIn](https://www.linkedin.com/in/mike-traytel) | [GitHub](https://github.com/miketraytel) | traytel.mike@gmail.com
+[LinkedIn](https://www.linkedin.com/in/mikhail-traitel) | [GitHub](https://github.com/mikhail-traitel) | traytel.mike@gmail.com
 
 ## License
 

@@ -443,13 +443,13 @@
 
       '<h2>What the demo cannot show</h2>' +
       '<div class="static-card">' +
-      '<p>The production solution also includes a C# Dataverse plugin suite with dozens of registered steps - including pre-validation enforcement of per-relationship append security the platform privilege model cannot express - a multi-role security model managed through Dataverse Teams with automated provisioning, multi-environment ALM with pipelines, and an AI-augmented delivery workflow. Code samples: <a href="https://github.com/miketraytel" target="_blank" rel="noopener">github.com/miketraytel</a>.</p>' +
+      '<p>The production solution also includes a C# Dataverse plugin suite with dozens of registered steps - including pre-validation enforcement of per-relationship append security the platform privilege model cannot express - a multi-role security model managed through Dataverse Teams with automated provisioning, multi-environment ALM with pipelines, and an AI-augmented delivery workflow. Code samples: <a href="https://github.com/mikhail-traitel" target="_blank" rel="noopener">github.com/mikhail-traitel</a>.</p>' +
       '</div>' +
 
       '<h2>Author</h2>' +
       '<div class="static-card">' +
       '<p><b>Mikhail Traitel</b> - Power Platform Developer / Solution Architect, 15 years in business process automation. Remote (UTC+4).</p>' +
-      '<p><a href="https://www.linkedin.com/in/mike-traytel" target="_blank" rel="noopener">linkedin.com/in/mike-traytel</a> - <a href="https://github.com/miketraytel" target="_blank" rel="noopener">github.com/miketraytel</a> - traytel.mike@gmail.com</p>' +
+      '<p><a href="https://www.linkedin.com/in/mikhail-traitel" target="_blank" rel="noopener">linkedin.com/in/mikhail-traitel</a> - <a href="https://github.com/mikhail-traitel" target="_blank" rel="noopener">github.com/mikhail-traitel</a> - traytel.mike@gmail.com</p>' +
       '</div>' +
       '<p style="font-size:12px;color:var(--fluent-neutral-tertiary)">All names, people, companies, and numbers in this demo are fictional. Built as a portfolio work sample.</p>' +
       '</div>');

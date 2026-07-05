@@ -8,7 +8,7 @@
   "homepage": "https://power-platform-events-portfolio.pages.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/miketraytel/power-platform-events-portfolio.git"
+    "url": "git+https://github.com/mikhail-traitel/power-platform-events-portfolio.git"
   },
   "scripts": {
     "build": "node build.mjs",
